@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forgalomszámláló – Mobilis</title>
+<link rel="stylesheet" href="css/style.css">
+<!-- tartalék betűforrás online megtekintéshez; offline (kioszk) a helyi fonts/ mappa töltődik, ez nem blokkol -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@500;700;800;900&display=swap" media="print" onload="this.media='all'">
+</head>
+<body>
+<div id="viewport">
+  <div id="stage" data-state="attract">
+    <header id="top"></header>
+    <main id="field">
+      <canvas id="scene" aria-label="Felülnézeti városi forgalom"></canvas>
+      <div id="dim"></div>
+      <div id="overlay"></div>
+      <div id="guide"></div>
+    </main>
+    <footer id="bar">
+      <div class="slot blue" data-btn="blue"><div class="slot-in"></div></div>
+      <div class="slot green" data-btn="green"><div class="slot-in"></div></div>
+      <div class="slot red" data-btn="red"><div class="slot-in"></div></div>
+    </footer>
+    <!-- Vissza sáv: a fizikai vissza gomb (bal oldalt, a képernyőhöz közelebb) jelölése; ha nem használható, szürke -->
+    <div id="back" class="off"><span class="arr"><svg viewBox="0 0 48 48"><path d="M20 10 L8 22 L20 34" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 22 H30 a10 10 0 0 1 0 20 H24" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/></svg></span><span class="lab">Vissza</span></div>
+  </div>
+</div>
+
+<!-- Fejlesztői gombsor: a fizikai gombokat helyettesíti asztali böngészőben (?kiosk esetén rejtett) -->
+<div id="devpad" aria-label="Virtuális gombok">
+  <button class="dome back" data-btn="back" title="Vissza gomb (0 / B / Backspace)">↩</button>
+  <button class="dome blue" data-btn="blue" title="Kék gomb (1 / A)"></button>
+  <button class="dome green" data-btn="green" title="Zöld gomb (2 / G)"></button>
+  <button class="dome red" data-btn="red" title="Piros gomb (3 / L)"></button>
+  <div class="devhint">0 = vissza, 1 2 3 vagy A G L · D = hibakereső</div>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/seeds.js"></script>
+<script src="js/geometry.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/content.js"></script>
+<script src="js/render.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
