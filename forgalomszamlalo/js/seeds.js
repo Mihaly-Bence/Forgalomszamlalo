@@ -1,2 +1,0 @@
-/* Automatikusan generálva: node tools/pickseeds.js – tesztelt forgatókönyvek (autó/bicikli/gyalogos áthaladás alapján) */
-FS.Config.seeds = {"priority":{"low":[31,41,47,49,117,135,19,25],"mid":[26,28,43,44,53,59,83,92],"high":[98,10,19,30,75,104,122,46]},"signal":{"low":[1,37,50,130,143,150,28,66],"mid":[1,54,61,86,142,156,7,38],"high":[14,118,4,31,42,117,66,105]},"roundabout":{"low":[15,22,44,48,78,93,100,107],"mid":[21,38,60,96,105,131,17,28],"high":[34,136,146,148,95,114,5,104]}};
